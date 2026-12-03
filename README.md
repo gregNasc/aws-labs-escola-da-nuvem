@@ -1,2 +1,26 @@
-# aws-labs-escola-da-nuvem
-Laboratórios AWS - Escola da Nuvem 
+# Laboratórios AWS - Escola da Nuvem (Cloud Practitioner)
+
+Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrutura, redes, automação e resolução de problemas durante a formação Cloud Practitioner da Escola da Nuvem.
+
+**Evidence policy:** observations are reconstructed from study records; commands and diagrams are illustrative unless explicitly identified as observed. Original course screenshots are not included. This is a personal learning portfolio, not official course material or proof of certification.
+
+## Lab index
+
+| Lab | Services | Evidence |
+|---|---|---|
+| [EC2 — Linux web server](01-ec2/README.md) | EC2, security groups, cloud-init | 24 Nov 2026: web server returned “Hello From Your Web Server!”; cloud-init reported completion. |
+| [IAM — EC2 role and S3 permissions](02-iam/README.md) | IAM, STS, EC2, S3 | 19 Nov 2026: EC2 trust document and role created; separate AttachUserPolicy attempt denied. |
+| [S3 — object storage and static assets](03-s3/README.md) | S3, AWS CLI, IAM | 19 Nov 2026: bucket policy exercise completed; earlier creation attempts returned BucketAlreadyExists and 403. |
+| [CloudFormation — declarative infrastructure](04-cloudformation/README.md) | CloudFormation, S3 | Historical guidance records a stack update after template corrections; final resource ID not recovered. |
+| [Application Load Balancer](05-load-balancer/README.md) | EC2, ALB, target groups | 25 Nov 2026: both targets reported Healthy. |
+| [EC2 Auto Scaling](06-auto-scaling/README.md) | EC2, Auto Scaling, ALB | 25 Nov 2026: two healthy targets reported; exact scaling settings not recovered. |
+| [Route 53 — DNS and routing](07-route53/README.md) | Route 53, DNS, health checks | 27 Nov 2026: two resolvers returned different addresses; access and email receipt later confirmed. |
+| [Lambda — event-driven word count](08-lambda-word-count/README.md) | S3, Lambda, SNS, IAM | 30 Nov 2026: three files uploaded and three notification emails received; exact counts not recovered. |
+| [Serverless sales analysis report](09-sales-analysis-report/README.md) | S3, Lambda, SNS | 2 Dec 2026: SNS topic created and report email received. Original dataset and Lambda source not recovered. |
+| [NAT Gateway — private subnet egress](10-nat-gateway/README.md) | VPC, NAT Gateway, IGW, route tables | 2 Dec 2026: NAT Gateway lab studied; successful NAT creation and routing not independently recovered. |
+| [Amazon RDS — private MariaDB](11-amazon-rds/README.md) | RDS, VPC, security groups | 3 Dec 2026: private MariaDB instance reached Available; database login result not recovered. |
+| [VPC — network troubleshooting](12-vpc-networking/README.md) | VPC, EC2, DNS, route tables | 3 Dec 2026: ping to 8.8.8.8 returned 3/3; amazon.com returned 0/3; HTTP result not recovered. |
+
+## Publication and security
+
+See [publication checklist](PUBLICATION.md) and [Portuguese summary](README.pt-BR.md). No credentials or live resource identifiers are intentionally included.

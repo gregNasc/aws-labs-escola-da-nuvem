@@ -1,0 +1,10 @@
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+.aws/
+__pycache__/
+*.pyc
+.venv/
+*.tfstate*
