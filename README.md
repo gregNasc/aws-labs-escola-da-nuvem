@@ -2,7 +2,7 @@
 
 Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrutura, redes, automação e resolução de problemas durante a formação Cloud Practitioner da Escola da Nuvem.
 
-**Evidence policy:** observations are reconstructed from study records; commands and diagrams are illustrative unless explicitly identified as observed. Original course screenshots are not included. This is a personal learning portfolio, not official course material or proof of certification.
+**Evidence policy:** observations are reconstructed from study records; commands and diagrams are illustrative unless explicitly identified as observed. Original course screenshots are not included; sanitized personal execution screenshots may be included when available. This is a personal learning portfolio, not official course material or proof of certification.
 
 ## Lab index
 
@@ -20,6 +20,8 @@ Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrut
 | [NAT Gateway — private subnet egress](10-nat-gateway/README.md) | VPC, NAT Gateway, IGW, route tables | 2 Dec 2026: NAT Gateway lab studied; successful NAT creation and routing not independently recovered. |
 | [Amazon RDS — private MariaDB](11-amazon-rds/README.md) | RDS, VPC, security groups | 3 Dec 2026: private MariaDB instance reached Available; database login result not recovered. |
 | [VPC — network troubleshooting](12-vpc-networking/README.md) | VPC, EC2, DNS, route tables | 3 Dec 2026: ping to 8.8.8.8 returned 3/3; amazon.com returned 0/3; HTTP result not recovered. |
+
+| [VPC Troubleshooting — connectivity and Flow Logs](13-vpc-troubleshooting/README.md) | VPC, EC2, NACL, S3, Flow Logs, AWS CLI | 5 Dec 2026: HTTP and SSH restored; 600 rejected records analyzed, ENI correlation and accepted SSH validated. Includes sanitized personal execution screenshots. |
 
 ## Publication and security
 
