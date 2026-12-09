@@ -22,6 +22,7 @@ Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrut
 | [VPC — network troubleshooting](12-vpc-networking/README.md) | VPC, EC2, DNS, route tables | 3 Dec 2026: ping to 8.8.8.8 returned 3/3; amazon.com returned 0/3; HTTP result not recovered. |
 
 | [VPC Troubleshooting — connectivity and Flow Logs](13-vpc-troubleshooting/README.md) | VPC, EC2, NACL, S3, Flow Logs, AWS CLI | 5 Dec 2026: HTTP and SSH restored; 600 rejected records analyzed, ENI correlation and accepted SSH validated. Includes sanitized personal execution screenshots. |
+| [Amazon S3 — Object Storage, Encryption and Access Control](14-s3-challenge/README.md) | S3, EC2, IAM, STS, AWS CLI | 9 Dec 2026: SSE-S3, object-only public read (200), anonymous listing and private object denied (403). Eight sanitized execution screenshots. |
 
 ## Publication and security
 
