@@ -24,6 +24,9 @@ Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrut
 | [VPC Troubleshooting — connectivity and Flow Logs](13-vpc-troubleshooting/README.md) | VPC, EC2, NACL, S3, Flow Logs, AWS CLI | 5 Dec 2026: HTTP and SSH restored; 600 rejected records analyzed, ENI correlation and accepted SSH validated. Includes sanitized personal execution screenshots. |
 | [Amazon S3 — Object Storage, Encryption and Access Control](14-s3-challenge/README.md) | S3, EC2, IAM, STS, AWS CLI | 9 Dec 2026: SSE-S3, object-only public read (200), anonymous listing and private object denied (403). Eight sanitized execution screenshots. |
 
+| [Amazon S3 — Secure File Sharing and Event Notifications](15-s3-secure-sharing/README.md) | S3, IAM, EC2, SNS, AWS CLI | 11 Dec 2026: upload, download and deletion validated; public ACL denied; S3 create/remove events delivered by email. Two sanitized execution screenshots. |
+| [AWS Infrastructure Monitoring — observability and compliance](16-infrastructure-monitoring/README.md) | Systems Manager, CloudWatch, SNS, EventBridge, AWS Config | 11 Dec 2026: 7 HTTP 404s triggered alarm and email; EC2 stopped event delivered; Config found 6 missing tags and volume check compliant. Two sanitized execution screenshots. |
+
 ## Publication and security
 
 See [publication checklist](PUBLICATION.md) and [Portuguese summary](README.pt-BR.md). No credentials or live resource identifiers are intentionally included.
