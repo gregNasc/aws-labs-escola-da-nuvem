@@ -26,6 +26,7 @@ Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrut
 
 | [Amazon S3 — Secure File Sharing and Event Notifications](15-s3-secure-sharing/README.md) | S3, IAM, EC2, SNS, AWS CLI | 11 Dec 2026: upload, download and deletion validated; public ACL denied; S3 create/remove events delivered by email. Two sanitized execution screenshots. |
 | [AWS Infrastructure Monitoring — observability and compliance](16-infrastructure-monitoring/README.md) | Systems Manager, CloudWatch, SNS, EventBridge, AWS Config | 11 Dec 2026: 7 HTTP 404s triggered alarm and email; EC2 stopped event delivered; Config found 6 missing tags and volume check compliant. Two sanitized execution screenshots. |
+| [AWS CloudTrail — Security Incident Investigation and Remediation](17-cloudtrail/README.md) | CloudTrail, S3, Athena, IAM, EC2 | 11 Dec 2026: traced an SSH rule change 64 seconds outside the Athena sample and restored the Café website. |
 
 ## Publication and security
 
