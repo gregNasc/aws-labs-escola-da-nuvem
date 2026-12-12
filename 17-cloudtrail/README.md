@@ -4,6 +4,24 @@
 
 A página inicial do Café passou a exibir uma ilustração no lugar da foto de pães. Ao revisar a instância, encontrei uma regra que permitia SSH de qualquer IPv4. Investiguei as duas mudanças separadamente.
 
+## Operation Monkey Man · Linha do tempo
+
+Em 11 de dezembro, o histórico do CloudTrail permitiu distinguir uma mudança de configuração das consultas que vieram depois. Horários em UTC.
+
+```mermaid
+sequenceDiagram
+    participant I as Identidade chaos
+    participant E as API do EC2
+    participant H as Histórico do CloudTrail
+    participant A as Amostra do Athena
+    I->>E: 22h54min07s · Autoriza SSH público
+    E-->>H: Autorização registrada
+    Note over H,A: Intervalo de 64 segundos
+    Note over A: 22h55min11s · Primeiro evento disponível
+    I->>E: Consultas periódicas aos grupos
+    Note over A: 23h16min34s · Fim da amostra de 370 eventos
+```
+
 ## Como a investigação chegou à identidade
 
 ```mermaid

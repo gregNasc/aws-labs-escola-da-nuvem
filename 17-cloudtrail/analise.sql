@@ -15,3 +15,10 @@ SELECT eventtime, useridentity.username, requestparameters, errorcode
 FROM cloudtrail_logs_lab
 WHERE eventname = 'AuthorizeSecurityGroupIngress'
 ORDER BY eventtime;
+
+-- Reproduzir a contagem por identidade no intervalo observado
+SELECT useridentity.type AS tipo, useridentity.username AS usuario, count(*) AS quantidade
+FROM cloudtrail_logs_lab
+WHERE eventtime BETWEEN '2026-12-11T22:55:11Z' AND '2026-12-11T23:16:34Z'
+GROUP BY 1, 2
+ORDER BY quantidade DESC;
