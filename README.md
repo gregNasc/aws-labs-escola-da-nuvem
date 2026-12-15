@@ -28,6 +28,22 @@ Portfólio pessoal de aprendizado prático em computação em nuvem, infraestrut
 | [AWS CloudTrail — Security Incident Investigation and Remediation](17-cloudtrail/README.md) | CloudTrail, S3, Athena, IAM, EC2 | 11 Dec 2026: traced an SSH rule change 64 seconds outside the Athena sample and restored the Café website. |
 | [AWS Cost Optimization — EC2 Rightsizing & FinOps](18-ec2-rightsizing/README.md) | EC2, EBS, RDS, AWS CLI, Pricing Calculator | 14 Dec 2026: validated order history after resizing. Estimated monthly cost fell 28.30% with simulated storage reduction. |
 
+## Study notes — EC2 tags and CloudFormation
+
+### EC2 inventory
+
+Use tags to group instances by purpose or environment. Check for missing values before counting each group. A shared Name tag can describe several instances, so it cannot uniquely identify a resource.
+
+### CloudFormation lifecycle
+
+When reviewing a stack deletion, check the overall stack status and the events for individual resources. A completed resource event only describes that resource.
+
+For S3, distinguish the logical ID in the template from the physical bucket name. The logical ID tells CloudFormation which resource to retain. The physical name identifies the bucket when checking its contents. If a bucket is retained, review its ownership and storage costs separately after stack deletion.
+
+## Next lab
+
+- [ ] **3.4 — Train an XGBoost model in Amazon SageMaker AI.** Split the data into training, validation and test sets. Use validation data to compare model settings and reserve the test set for final evaluation.
+
 ## Publication and security
 
 See [publication checklist](PUBLICATION.md) and [Portuguese summary](README.pt-BR.md). No credentials or live resource identifiers are intentionally included.
